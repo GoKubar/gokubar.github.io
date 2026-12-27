@@ -7,23 +7,23 @@
 <meta name="description" content="Kabir Goyal is a first-year computer science student at Carnegie Mellon who works on robotics software and FlashTeX, a LaTeX engine.">
 <link rel="canonical" href="https://gokubar.github.io/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#1141b0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10378e" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b2a78" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Kabir Goyal">
 <meta property="og:description" content="First-year computer science student at Carnegie Mellon. I work on robotics software and FlashTeX, a LaTeX engine.">
 <meta property="og:url" content="https://gokubar.github.io/">
-<meta property="og:image" content="https://gokubar.github.io/img/og.png">
+<meta property="og:image" content="https://gokubar.github.io/img/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A robot's path drawn on a grey foam field, beside the name Kabir Goyal">
+<meta property="og:image:alt" content="A robot carrying balls across a robotics field, beside the name Kabir Goyal">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
-<script type="module" src="site.js?v=4"></script>
+<link rel="stylesheet" href="style.css?v=22">
+<script type="module" src="site.js?v=17"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,10 +39,11 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#work">Skip to projects</a>
+<a class="skip" href="#ivy">Skip to projects</a>
 
-<header class="mat">
-  <div class="intro">
+<main>
+<div class="top">
+  <header class="intro">
     <h1>Kabir Goyal</h1>
     <p class="lead">I'm a first-year computer science student at Carnegie Mellon, and I work on software for robots.</p>
     <nav aria-label="Contact and profiles">
@@ -50,131 +51,233 @@
       <a rel="me" href="https://github.com/GoKubar">GitHub</a>
       <a rel="me" href="https://www.linkedin.com/in/kabir-goyal-36a53a296">LinkedIn</a>
     </nav>
-    <p>I wrote the swerve drive code in <a href="https://pedropathing.com">Pedro Pathing</a>, a library that more than 2,000 teams use in FIRST Tech Challenge (FTC), a high school robotics competition. I also wrote a lot of <a href="#ivy">Ivy</a>, which is its command library. This year I'm working on navigation for CMU's lunar rover team and on <a href="#flashtex">FlashTeX</a>, a LaTeX engine that recompiles documents as you edit them.</p>
+  </header>
+
+  <div class="bio prose">
+    <p>I'm a software engineering intern at <a href="#speechify">Speechify</a>, and this year I'm also working on navigation for CMU's <a href="#moon-miners">lunar rover team</a> and on <a href="#flashtex">FlashTeX</a>, a LaTeX engine that recompiles documents as you edit them.</p>
+    <p>Before that I wrote the swerve drive code in <a href="https://pedropathing.com">Pedro Pathing</a>, a library that more than 2,000 teams use in FIRST Tech Challenge (FTC), a high school robotics competition. I also wrote <a href="#ivy">Ivy</a>, which is its command library.</p>
   </div>
 
   <figure class="field">
-    <svg id="field" viewBox="0 0 144 144" role="group" aria-label="Top view of an FTC field. A swerve robot collects balls on the left and shoots them into the blue goal. They roll down a ramp along the wall, and the robot opens a gate to collect them again. An arrow on each wheel shows its velocity.">
-      <defs>
-        <pattern id="foam" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="translate(12 12)">
-          <path d="M12 0L11.45 0.35L11.45 1.65L12.55 2.35L12.55 3.65L11.45 4.35L11.45 5.65L12.55 6.35L12.55 7.65L11.45 8.35L11.45 9.65L12.55 10.35L12.55 11.65L11.45 12.35L11.45 13.65L12.55 14.35L12.55 15.65L11.45 16.35L11.45 17.65L12.55 18.35L12.55 19.65L11.45 20.35L11.45 21.65L12.55 22.35L12.55 23.65L12 24M0 12L0.35 11.45L1.65 11.45L2.35 12.55L3.65 12.55L4.35 11.45L5.65 11.45L6.35 12.55L7.65 12.55L8.35 11.45L9.65 11.45L10.35 12.55L11.65 12.55L12.35 11.45L13.65 11.45L14.35 12.55L15.65 12.55L16.35 11.45L17.65 11.45L18.35 12.55L19.65 12.55L20.35 11.45L21.65 11.45L22.35 12.55L23.65 12.55L24 12"/>
-        </pattern>
-      </defs>
-      <rect class="foam" width="144" height="144"/>
-      <rect fill="url(#foam)" width="144" height="144"/>
-      <path class="tape" d="M1 1L72 72L143 1M48 143L72 120L96 143M0 121H23V144M144 121H121V144"/>
-      <path class="lane-red" d="M6.4 121V74.5"/>
-      <path class="lane-blue" d="M137.6 121V74.5"/>
-      <path class="goal blue" d="M0 0H27L0 27Z"/>
-      <path class="goal red" d="M144 0H117L144 27Z"/>
-      <path class="ramp" d="M0 27H6.2V74.5H0ZM137.8 27H144V74.5H137.8Z"/>
-      <path class="rail blue" d="M6.2 27V74.5"/>
-      <path class="rail red" d="M137.8 27V74.5"/>
-      <path id="gate" d="M0 74.5H9"/>
-      <path class="shut" d="M144 74.5H135"/>
+    <svg id="field" viewBox="0 0 144 144" role="group" aria-label="Top view of an FTC field. A swerve robot collects balls on the left and shoots them into the blue goal. They roll down a ramp along the wall, and the robot opens a gate to collect some of them again while the rest roll on down the wall. An arrow on each wheel shows its velocity.">
+      <g id="play-field">
+      <rect class="mat" width="144" height="144"/>
+      <path class="grid" d="M24 0V144M48 0V144M72 0V144M96 0V144M120 0V144M0 24H144M0 48H144M0 72H144M0 96H144M0 120H144"/>
+      <path id="zones" d="M0 0H144L72 72ZM48 144L72 120L96 144Z"/>
+      <path class="tape" d="M10 10L72 72L134 10M48 144L72 120L96 144M0 120H24V144M144 120H120V144"/>
+      <path class="blue tape" d="M14 71H24M14 73.5H24M137 74.5V120M96 102H114V120H96Z"/>
+      <path class="red tape" d="M130 71H120M130 73.5H120M7 74.5V120M48 102H30V120H48Z"/>
+      <path class="ramp" d="M0 24H7V74.5H0ZM144 24H137V74.5H144Z"/>
+      <path class="blue goal" d="M0 0H24.5L7 24.5H0Z"/>
+      <path class="red goal" d="M144 0H119.5L137 24.5H144Z"/>
+      <path class="red gate" d="M144 74.5H134"/>
+      <path id="gate" class="blue gate" d="M0 74.5H10"/>
       <path id="routes" d="M17.73 33.37L58 58M58 58Q58.09 97.79 13.99 90.79M13.99 90.79L53.99 65.14M53.99 65.14Q56.09 84.79 11.5 88M11.5 88L53.99 65.14M53.99 65.14Q56.09 84.79 11.5 88M11.5 88L53.99 65.14M53.99 65.14L20.59 62.14M20.59 62.14L53.99 65.14M53.99 65.14Q56.09 84.79 11.5 88M11.5 88L53.99 65.14M53.99 65.14Q71.09 125.79 11.59 110.79M11.59 110.79L56.99 41.14"/>
-      <g id="robot" transform="translate(36.2 90.8) rotate(180)">
-        <rect class="chassis" x="-9" y="-9" width="18" height="18" rx="1.6"/>
-        <g class="pod" transform="translate(5.45 -6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
-        <g class="pod" transform="translate(5.45 6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
-        <g class="pod" transform="translate(-5.45 -6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
-        <g class="pod" transform="translate(-5.45 6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
-        <path class="nose" d="M9 -5.5V5.5"/>
-      </g>
-      <g id="balls"></g>
-      <path id="velocities"/>
+      <path id="leg"/>
       <g id="spot" tabindex="0" role="application" aria-roledescription="movable point" aria-label="Shooting spot. Use the arrow keys to move it." aria-describedby="verdict" transform="translate(53.99 65.14)">
         <circle class="grab" r="9"/>
         <circle class="ring" r="4.6"/>
       </g>
+      <g id="robot" transform="translate(17.74 33.37) rotate(180)">
+        <rect class="frame" x="-8.3" y="-8.3" width="16.6" height="16.6" rx="1"/>
+        <path class="front" d="M8 -7.5V7.5"/>
+        <rect class="pod" x="-1.4" y="-.7" width="2.8" height="1.4" transform="translate(5.45 -6.81)"/>
+        <rect class="pod" x="-1.4" y="-.7" width="2.8" height="1.4" transform="translate(5.45 6.81)"/>
+        <rect class="pod" x="-1.4" y="-.7" width="2.8" height="1.4" transform="translate(-5.45 -6.81)"/>
+        <rect class="pod" x="-1.4" y="-.7" width="2.8" height="1.4" transform="translate(-5.45 6.81)"/>
+      </g>
+      <g id="balls"></g>
+      <path id="velocities"/>
+      </g>
     </svg>
     <figcaption>
-      <div id="controls" hidden>
-        <button id="play" type="button" aria-label="Run the robot"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="go" d="M4 2.5v11l9-5.5z"/><path class="stop" d="M4 3h3v10H4zM9 3h3v10H9z"/></svg></button>
-        <input id="scrub" type="range" min="0" max="30" step="0.05" value="0" aria-label="Time in the routine">
-        <button id="reset" type="button" hidden>Reset</button>
+      <div class="controls" id="controls" hidden>
+        <button class="button" id="play" type="button" aria-label="Run the robot">Run</button>
+        <input class="scrub" id="scrub" type="range" min="0" max="30" step="0.05" value="0" aria-label="Time in the routine">
+        <span id="tally" aria-hidden="true"></span>
       </div>
-      <p class="verdict"><output id="verdict">26.6 s of the 30 s allowed.</output> <span id="hint" hidden>Drag the ring to change where the robot shoots from.</span></p>
-      <p class="source">The paths and waits come from <a href="https://github.com/MOEbo-Sapiens/moebo-sapiens-decode/blob/cd3fc8d/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/opmodes/Auto.java">the code we ran at Worlds</a> (the speeds and the balls are simulated).</p>
+      <p class="verdict"><output id="verdict">The routine takes 26.6 s of the 30 s allowed.</output> <span id="hint" hidden>Drag the ring to change where the robot does most of its shooting.</span> <button id="reset" class="text" type="button" hidden>Put the ring back</button></p>
     </figcaption>
   </figure>
-
-  <p class="about-robot">The robot here is running our FTC team's 21-ball autonomous from 2026. It had a coaxial swerve drivetrain, which was faster than anything we'd used before but a lot harder to program, so I wrote a path follower for it called <a href="https://github.com/GoKubar/MOEtion">MOEtion</a>. Its drive code became Pedro Pathing's swerve support, and I also wrote the <a href="https://pedropathing.com/docs/pathing/tuning/drivetrain/swerve/swerve-tuning">tuning guide</a>. The wheels here run on those same swerve kinematics: each wheel's velocity (the yellow arrow) is the robot's velocity plus the part that comes from turning.</p>
-</header>
-
-<main id="work">
-  <section id="flashtex">
-    <div class="head">
-      <h2>FlashTeX</h2>
-      <p class="links"><a href="https://flash-tex.github.io/flashtex">Website</a> <a href="https://github.com/flash-tex/flashtex">Source</a> (100+ stars)</p>
-    </div>
-    <div class="prose">
-      <p>FlashTeX is a LaTeX engine written in Rust, with a native Mac editor. It's basically a superset of pdfTeX: the PDFs come out byte for byte the same (we've checked this on a 592-page math textbook, among others), but it also compiles incrementally. LaTeX normally rebuilds the whole document every time, while FlashTeX keeps its state between compiles and only redoes the pages that an edit affects, so the preview updates as you type.</p>
-      <p>We started it at HackCMU 2026, where it won the optimization track, and we're still working on it.</p>
-    </div>
-
-    <figure id="race">
-      <h3>Time to update after one edit to a 1,002-page document</h3>
-      <div class="lane"><span>FlashTeX, until the edited page is ready</span><strong>19.6 ms</strong><i class="bar flash"></i></div>
-      <div class="lane"><span>pdfLaTeX, one full pass</span><strong>12.1 s</strong><i class="bar pdf"></i></div>
-      <figcaption>
-        <button id="run-race" type="button" hidden>Run both in real time</button>
-        <span id="clock" aria-hidden="true"></span>
-        <span id="clock-done" class="unseen" role="status"></span>
-        <span class="note">FlashTeX's bar is hard to see because both are drawn to the same scale. The times are medians on the same GitHub-hosted M1 machine, from <a href="https://github.com/flash-tex/flashtex#benchmarks">our benchmarks</a>.</span>
-      </figcaption>
-    </figure>
-
-    <picture>
-      <source media="(max-width: 640px)" srcset="img/flashtex-narrow-720.webp" width="720" height="746">
-      <img class="shot" src="img/flashtex-window-1800.webp" srcset="img/flashtex-window-1000.webp 1000w, img/flashtex-window-1800.webp 1800w" sizes="(max-width: 1280px) 92vw, 1190px" width="1800" height="1128" loading="lazy" alt="The full FlashTeX window on a Mac, with a math textbook open: project files, LaTeX source, the typeset page and a list of warnings.">
-    </picture>
-  </section>
 
   <section id="ivy">
     <div class="head">
       <h2>Ivy</h2>
-      <p class="links"><a href="https://pedropathing.com/docs/ivy">Docs</a> <a href="https://github.com/Pedro-Pathing/Ivy">Source</a></p>
+      <p class="links"><a href="https://pedropathing.com/docs/ivy">Docs</a> <a href="https://github.com/Pedro-Pathing/Ivy" aria-label="Source for Ivy">Source</a></p>
     </div>
     <div class="prose">
-      <p>Ivy is a command library for FTC robots. You write small commands (like following a path or running the intake) and combine them, and one scheduler runs them all on a single thread. We made it because otherwise you end up managing state machines by hand, which gets pretty hard to follow when the robot has to drive, collect and shoot at the same time.</p>
+      <p>Ivy is a command library for FTC robots. A command is anything the robot does, like following a path or running the intake. Combine a few and you get another command, which you can combine again. One scheduler runs everything on a single thread, so a lot can happen at once without you keeping track of it by hand.</p>
       <p>I wrote it with Baron Henderson, Davis Luxenberg and other Pedro Pathing contributors, and it's now the official command library for Pedro Pathing.</p>
     </div>
-
-    <figure class="cycle">
-      <h3>Example: picking up balls and shooting them</h3>
-      <div class="rows">
-        <code>sequential(</code><i></i>
-        <code>  deadline(</code><i></i>
-        <code>    follow(follower, toRow),</code><i class="bar" style="--from:0;--to:1.29"></i>
-        <code>    waitMs(700).then(intake.run())</code><i class="bar two" style="--from:0;--to:1.29"></i>
-        <code>  ),</code><i></i>
-        <code>  follow(follower, toGoal),</code><i class="bar" style="--from:1.29;--to:2.57"></i>
-        <code>  race(</code><i></i>
-        <code>    waitUntil(shooter::ready),</code><i class="bar" style="--from:2.57;--to:2.77"></i>
-        <code>    waitMs(500)</code><i class="bar cut" style="--from:2.57;--to:2.77"></i>
-        <code>  ),</code><i></i>
-        <code>  shooter.fire()</code><i class="bar" style="--from:2.77;--to:2.92"></i>
-        <code>)</code><i></i>
+    <p class="how">This is <a href="https://github.com/MOEbo-Sapiens/moebo-sapiens-decode/blob/cd3fc8d/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/opmodes/Auto.java">what we ran at Worlds</a>. Each line is a few commands, some of them running at once, but it still moves around like one line. Drag them into another order and the robot will run it.</p>
+    <div class="stage">
+      <svg id="again" viewBox="0 0 144 144" role="img" aria-label="The same field and robot as at the top of the page"><use href="#play-field"/></svg>
+      <div class="code" id="routine" role="group" aria-label="The routine in Ivy"><span>schedule(updateShooter,</span><span>  sequential(</span><button class="line" type="button" disabled>    shootPreloads(),</button>
+        <ol id="cycles">
+          <li data-cycle="middle"><button class="grip" type="button" aria-label="Move this line" disabled></button><button class="line" type="button" disabled>    runCycle(pickupMiddle, shootMiddle, shootTime, 700, 600),</button></li>
+          <li data-cycle="gate1"><button class="grip" type="button" aria-label="Move this line" disabled></button><button class="line" type="button" disabled>    gateCycle(shootTime, 750),</button></li>
+          <li data-cycle="gate2"><button class="grip" type="button" aria-label="Move this line" disabled></button><button class="line" type="button" disabled>    gateCycle(shootTime, 1500),</button></li>
+          <li data-cycle="close"><button class="grip" type="button" aria-label="Move this line" disabled></button><button class="line" type="button" disabled>    runCycle(pickupClose, shootClose, shootTime, 900, 500),</button></li>
+          <li data-cycle="gate3"><button class="grip" type="button" aria-label="Move this line" disabled></button><button class="line" type="button" disabled>    gateCycle(shootTime, 1000),</button></li>
+        </ol>
+        <button class="line" type="button" disabled>    runCycle(pickupFar, shootFarAndPark, shootTime + 125, 700, 750),</button><button class="line" type="button" disabled>    shootAndSetIntaking(),</button><span>    waitMs(500),</span><span>    robot.setIntakePower(0),</span><span>    robot.deactivateShooter()</span><span>  )</span><span>);</span></div>
+      <div id="lanes" role="img" aria-label="What the drivetrain, the intake and the shooter are each doing during the line that's running" hidden>
+        <p>Inside <code id="inside"></code></p>
+        <span>Drive</span><div data-lane="drive"></div>
+        <span>Intake</span><div data-lane="intake"></div>
+        <span>Shooter</span><div data-lane="shooter"></div>
+        <div class="over"><i id="now"></i></div>
       </div>
-      <figcaption>The bars show when each command runs (2.9 seconds in total, with simulated motors). <code>deadline</code> stops the intake once the robot is done driving, and <code>race</code> shoots as soon as the shooter is ready, or after 500 ms if it never is.</figcaption>
+      <div class="controls" id="result" hidden>
+        <button class="button" id="play-here" type="button">Run</button>
+        <p><strong id="score"></strong> <button class="text" id="undo" type="button" hidden>Put the lines back</button></p>
+      </div>
+    </div>
+    <details>
+      <summary>Compare a smaller routine with and without Ivy</summary>
+      <p>This is the driving from the example in Pedro Pathing's docs, which comes both ways: in Ivy and as a state machine.</p>
+      <fieldset class="choice">
+        <legend class="unseen">Version to show</legend>
+        <label><input type="radio" name="version" id="show-ivy" checked>With Ivy <span>12 lines</span></label>
+        <label><input type="radio" name="version" id="show-plain">Without Ivy <span>55 lines</span></label>
+      </fieldset>
+      <pre class="code" id="with-ivy">public Command autoRoutine() {
+  return sequential(
+    follow(follower, scorePreload),
+    follow(follower, grabPickup1, true),
+    follow(follower, scorePickup1, true),
+    follow(follower, grabPickup2, true),
+    follow(follower, scorePickup2, true),
+    follow(follower, grabPickup3, true),
+    follow(follower, scorePickup3, true),
+    follow(follower, leave, true)
+  );
+}
+</pre>
+      <pre class="code" id="without-ivy" tabindex="0" aria-label="The state machine version">public void autonomousPathUpdate() {
+  switch (pathState) {
+    case 0:
+      follower.followPath(scorePreload);
+      setPathState(1);
+      break;
+    case 1:
+      if (!follower.isBusy()) {
+        follower.followPath(grabPickup1, true);
+        setPathState(2);
+      }
+      break;
+    case 2:
+      if (!follower.isBusy()) {
+        follower.followPath(scorePickup1, true);
+        setPathState(3);
+      }
+      break;
+    case 3:
+      if (!follower.isBusy()) {
+        follower.followPath(grabPickup2, true);
+        setPathState(4);
+      }
+      break;
+    case 4:
+      if (!follower.isBusy()) {
+        follower.followPath(scorePickup2, true);
+        setPathState(5);
+      }
+      break;
+    case 5:
+      if (!follower.isBusy()) {
+        follower.followPath(grabPickup3, true);
+        setPathState(6);
+      }
+      break;
+    case 6:
+      if (!follower.isBusy()) {
+        follower.followPath(scorePickup3, true);
+        setPathState(7);
+      }
+      break;
+    case 7:
+      if (!follower.isBusy()) {
+        follower.followPath(leave, true);
+        setPathState(8);
+      }
+      break;
+    case 8:
+      if (!follower.isBusy()) {
+        setPathState(-1);
+      }
+      break;
+  }
+}
+</pre>
+      <p class="fine">The code is from <a href="https://github.com/Pedro-Pathing/docs/blob/2c7fb3e/content/docs/pathing/examples/auto.mdx">the docs for Pedro Pathing 2</a>, without the comments, the setup or the state machine's <code>setPathState</code> helper.</p>
+    </details>
+  </section>
+</div>
+
+<div class="work" id="work">
+  <section id="swerve">
+    <h2>Swerve robot</h2>
+    <div class="prose">
+      <p>The robot at the top of this page is running our FTC team's 21-ball autonomous from 2026. It had a coaxial swerve drivetrain, which was faster than anything we'd used before but a lot harder to program, so I wrote a path follower for it called <a href="https://github.com/GoKubar/MOEtion">MOEtion</a>. Its drive code became Pedro Pathing's swerve support, and I also wrote the <a href="https://pedropathing.com/docs/pathing/tuning/drivetrain/swerve/swerve-tuning">tuning guide</a>. The wheels here use those same swerve kinematics.</p>
+      <p>The robot collects balls, shoots them into the blue goal, and then opens the gate so that they roll back out and it can shoot some of them again. The orange arrows are the velocity each wheel needs. They line up when the robot drives without turning and split apart <span class="whole"><button id="turn" class="text" type="button" disabled>when it turns</button>.</span> The paths and waits come from <a href="https://github.com/MOEbo-Sapiens/moebo-sapiens-decode/blob/cd3fc8d/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/opmodes/Auto.java">the code we ran at Worlds</a> (the speeds and the balls are simulated).</p>
+    </div>
+  </section>
+
+  <section id="flashtex">
+    <div class="about">
+      <div class="head">
+        <h2>FlashTeX</h2>
+        <p class="links"><a href="https://flash-tex.github.io/flashtex">Website</a> <a href="https://github.com/flash-tex/flashtex" aria-label="Source for FlashTeX">Source</a> (100+ stars)</p>
+      </div>
+      <figure class="shot">
+        <img src="img/flashtex-mac-1800.webp" srcset="img/flashtex-mac-1000.webp 1000w, img/flashtex-mac-1800.webp 1800w" sizes="(max-width: 1370px) 91vw, 78rem" width="1800" height="896" loading="lazy" alt="FlashTeX with a math textbook open. The project's files are on the left, then the LaTeX source, then the typeset page.">
+        <figcaption>The Mac app with a math textbook open.</figcaption>
+      </figure>
+      <div class="prose">
+        <p>FlashTeX is a LaTeX engine written in Rust, with a native Mac editor. I've worked on all of it: the engine, the incremental compiling and the Mac app. It's basically a superset of pdfTeX: the engine's PDFs come out byte for byte the same (I've checked this on a 592-page math textbook, among others), but it also compiles incrementally. LaTeX normally rebuilds the whole document every time, while FlashTeX keeps its state between compiles and only redoes the pages that an edit affects, so the preview updates as you type.</p>
+        <p>In <a href="https://github.com/flash-tex/flashtex#benchmarks">the benchmarks</a>, an edit to a 1,002-page document shows up in 19.6 ms, and one pdfLaTeX run over the same document takes 12.1 s.</p>
+        <p>I started it with teammates at HackCMU 2026, where it won the optimization track, and I'm still working on it.</p>
+      </div>
+    </div>
+
+    <figure id="speed">
+      <h3>The same edit in FlashTeX and pdfLaTeX</h3>
+      <p>FlashTeX's page changes as you type. With pdfLaTeX you don't see the edit until you stop and compile.</p>
+      <div class="panes" id="demo" hidden>
+        <div class="editor">
+          <p class="label"><strong>Source</strong></p>
+          <pre class="code"><span id="demo-before"></span><span id="demo-typed"></span><i class="caret"></i><span id="demo-after"></span></pre>
+        </div>
+        <button class="button" id="demo-run" type="button">Type an edit</button>
+        <div class="flash">
+          <p class="label"><strong>FlashTeX</strong> <span>up to date</span></p>
+          <svg class="typeset" id="flash-page" viewBox="0 0 230 80" preserveAspectRatio="xMidYMin" role="img" aria-label="FlashTeX's page: a proof that the integral of e to the minus x squared is the square root of pi"></svg>
+        </div>
+        <div class="pdf">
+          <p class="label"><strong>pdfLaTeX</strong> <span id="pdf-state"></span></p>
+          <svg class="typeset" id="pdf-page" viewBox="0 0 230 80" preserveAspectRatio="xMidYMin" role="img" aria-label="pdfLaTeX's page of the same proof"></svg>
+        </div>
+        <p class="caption">This is a replay, but the pages are real LaTeX output. FlashTeX keeps the last good page while the source has an error. pdfLaTeX gets about half a second here, its time on a three-page homework in the benchmarks.</p>
+        <span id="demo-news" class="unseen" role="status"></span>
+      </div>
     </figure>
   </section>
 
   <section id="more">
     <h2>Other work</h2>
-    <dl>
-      <div>
+    <dl class="jobs">
+      <div id="moon-miners">
         <dt>CMU Moon Miners</dt><dd class="when">Since September 2026</dd>
-        <dd>We're building a rover for NASA's Lunabotics challenge, and I'm a core member of the navigation team (ROS 2 and Nav2). I added a costmap that remembers obstacles after the rover can't see them anymore and a recovery that backs it out when it gets stuck, and I made randomized maps to test the planner on. I've also done much of the data processing for training our own obstacle detection model, like aligning and labeling the LiDAR scans.</dd>
+        <dd>We're building a rover for NASA's Lunabotics challenge, and I work on its navigation (ROS&nbsp;2 and Nav2). I added a costmap that remembers obstacles after the rover can't see them anymore and a recovery that backs it out when it gets stuck, and I made randomized maps to test the planner on. I've also done much of the data processing for training our own obstacle detection model, like aligning and labeling the LiDAR scans.</dd>
       </div>
-      <div>
+      <div id="speechify">
         <dt>Speechify</dt><dd class="when">Since October 2026</dd>
         <dd>I'm a software engineering intern. I built Speechify's Firefox extension and a Linux desktop dictation app in Rust. I also improved the internal QA tooling from catching 28% of bugs to 57%, and I co-led the rollout of SimCloud, a cloud iOS simulator platform.</dd>
       </div>
       <div>
         <dt>Teaching assistant</dt><dd class="when">Spring 2027</dd>
-        <dd>Principles of Imperative Computation (15-122) at Carnegie Mellon.</dd>
+        <dd>Principles of Imperative Computation <span class="whole">(15-122)</span> at Carnegie Mellon.</dd>
       </div>
       <div>
         <dt>Automatic eyedropper</dt><dd class="when">Summer 2025</dd>
@@ -186,10 +289,11 @@
       </div>
       <div>
         <dt>FTC robotics</dt><dd class="when">2021 to 2026</dd>
-        <dd>I led the software for my teams. We won three Delaware championships and went to Worlds four times. In 2026 our team, MOE, reached the playoffs in our division at Worlds and won the <a href="https://ftc-events.firstinspires.org/2025/team/365">Innovate Award</a>.</dd>
+        <dd>I led the software for my teams. We won three Delaware championships and went to Worlds four times. In 2026 our team, MOE, reached the playoffs in our division at Worlds and won its <a href="https://ftc-events.firstinspires.org/2025/team/365">Innovate Award</a>, then took <a href="https://ftc-events.firstinspires.org/2025/USCHSLAOS/playoffs">3rd place</a> at the Multinational Tech Invitational (MTI), where <a href="https://www.firstchesapeake.org/mti">nearly half</a> of the season's top 50 matches were played.</dd>
       </div>
     </dl>
   </section>
+</div>
 </main>
 
 <footer>
