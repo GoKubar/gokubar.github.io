@@ -105,7 +105,7 @@ const still = matchMedia("(prefers-reduced-motion: reduce)");
 
   function tick(now) {
     if (!playing) return;
-    t += Math.min(0.05, (now - last) / 1000);
+    t += Math.min(0.05, Math.max(0, (now - last) / 1000));
     last = now;
     if (t >= routine.end) {
       t = routine.end;
@@ -195,10 +195,11 @@ const still = matchMedia("(prefers-reduced-motion: reduce)");
   run.hidden = false;
   run.addEventListener("click", () => {
     cancelAnimationFrame(raf);
-    const start = performance.now();
+    let start;
     done.textContent = "";
     run.textContent = "Run it again";
     const step = (now) => {
+      start ??= now;
       const s = Math.min(FULL, (now - start) / 1000);
       race.style.setProperty("--pdf", s / FULL);
       race.style.setProperty("--flash", Math.min(1, s / 0.0196));
