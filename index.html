@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabir Goyal</title>
+<meta name="description" content="Kabir Goyal is a first-year computer science student at Carnegie Mellon who works on robotics software and FlashTeX, a LaTeX engine.">
+<link rel="canonical" href="https://gokubar.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1141b0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b2a78" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Kabir Goyal">
+<meta property="og:description" content="First-year computer science student at Carnegie Mellon. I work on robotics software and FlashTeX, a LaTeX engine.">
+<meta property="og:url" content="https://gokubar.github.io/">
+<meta property="og:image" content="https://gokubar.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A robot's path drawn on a grey foam field, beside the name Kabir Goyal">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=4">
+<script type="module" src="site.js?v=3"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Kabir Goyal",
+    "url": "https://gokubar.github.io/",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Carnegie Mellon University" },
+    "sameAs": ["https://github.com/GoKubar", "https://www.linkedin.com/in/kabir-goyal-36a53a296"]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="mat">
+  <div class="intro">
+    <h1>Kabir Goyal</h1>
+    <p class="lead">I'm a first-year computer science student at Carnegie Mellon, and I work on software for robots.</p>
+    <nav aria-label="Contact and profiles">
+      <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#107;&#99;&#103;&#111;&#121;&#97;&#108;&#64;&#97;&#110;&#100;&#114;&#101;&#119;&#46;&#99;&#109;&#117;&#46;&#101;&#100;&#117;">Email</a>
+      <a rel="me" href="https://github.com/GoKubar">GitHub</a>
+      <a rel="me" href="https://www.linkedin.com/in/kabir-goyal-36a53a296">LinkedIn</a>
+    </nav>
+    <p>I wrote the swerve drive code in <a href="https://pedropathing.com">Pedro Pathing</a>, a library that more than 2,000 teams use in FIRST Tech Challenge (FTC), a high school robotics competition. I also wrote a lot of <a href="#ivy">Ivy</a>, which is its command library. This year I'm working on navigation for CMU's lunar rover team and on <a href="#flashtex">FlashTeX</a>, a LaTeX engine that recompiles documents as you edit them.</p>
+  </div>
+
+  <figure class="field">
+    <svg id="field" viewBox="0 0 144 144" role="group" aria-label="Top view of an FTC field. A swerve robot collects balls on the left and shoots them into the blue goal. They roll down a ramp along the wall, and the robot opens a gate to collect them again. An arrow on each wheel shows its velocity.">
+      <defs>
+        <pattern id="foam" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="translate(12 12)">
+          <path d="M12 0L11.45 0.35L11.45 1.65L12.55 2.35L12.55 3.65L11.45 4.35L11.45 5.65L12.55 6.35L12.55 7.65L11.45 8.35L11.45 9.65L12.55 10.35L12.55 11.65L11.45 12.35L11.45 13.65L12.55 14.35L12.55 15.65L11.45 16.35L11.45 17.65L12.55 18.35L12.55 19.65L11.45 20.35L11.45 21.65L12.55 22.35L12.55 23.65L12 24M0 12L0.35 11.45L1.65 11.45L2.35 12.55L3.65 12.55L4.35 11.45L5.65 11.45L6.35 12.55L7.65 12.55L8.35 11.45L9.65 11.45L10.35 12.55L11.65 12.55L12.35 11.45L13.65 11.45L14.35 12.55L15.65 12.55L16.35 11.45L17.65 11.45L18.35 12.55L19.65 12.55L20.35 11.45L21.65 11.45L22.35 12.55L23.65 12.55L24 12"/>
+        </pattern>
+      </defs>
+      <rect class="foam" width="144" height="144"/>
+      <rect fill="url(#foam)" width="144" height="144"/>
+      <path class="tape" d="M1 1L72 72L143 1M48 143L72 120L96 143M0 121H23V144M144 121H121V144"/>
+      <path class="lane-red" d="M6.4 121V74.5"/>
+      <path class="lane-blue" d="M137.6 121V74.5"/>
+      <path class="goal blue" d="M0 0H27L0 27Z"/>
+      <path class="goal red" d="M144 0H117L144 27Z"/>
+      <path class="ramp" d="M0 27H6.2V74.5H0ZM137.8 27H144V74.5H137.8Z"/>
+      <path class="rail blue" d="M6.2 27V74.5"/>
+      <path class="rail red" d="M137.8 27V74.5"/>
+      <path id="gate" d="M0 74.5H9"/>
+      <path class="shut" d="M144 74.5H135"/>
+      <path id="routes" d="M17.73 33.37L58 58M58 58Q58.09 97.79 13.99 90.79M13.99 90.79L53.99 65.14M53.99 65.14Q56.09 84.79 11.5 88M11.5 88L53.99 65.14M53.99 65.14Q56.09 84.79 11.5 88M11.5 88L53.99 65.14M53.99 65.14L20.59 62.14M20.59 62.14L53.99 65.14M53.99 65.14Q56.09 84.79 11.5 88M11.5 88L53.99 65.14M53.99 65.14Q71.09 125.79 11.59 110.79M11.59 110.79L56.99 41.14"/>
+      <g id="robot" transform="translate(36.2 90.8) rotate(180)">
+        <rect class="chassis" x="-9" y="-9" width="18" height="18" rx="1.6"/>
+        <g class="pod" transform="translate(5.45 -6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
+        <g class="pod" transform="translate(5.45 6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
+        <g class="pod" transform="translate(-5.45 -6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
+        <g class="pod" transform="translate(-5.45 6.81)"><rect x="-2.2" y="-1" width="4.4" height="2" rx=".5"/></g>
+        <path class="nose" d="M9 -5.5V5.5"/>
+      </g>
+      <g id="balls"></g>
+      <path id="velocities"/>
+      <g id="spot" tabindex="0" role="application" aria-roledescription="movable point" aria-label="Shooting spot. Use the arrow keys to move it." aria-describedby="verdict" transform="translate(53.99 65.14)">
+        <circle class="grab" r="9"/>
+        <circle class="ring" r="4.6"/>
+      </g>
+    </svg>
+    <figcaption>
+      <div id="controls" hidden>
+        <button id="play" type="button" aria-label="Run the robot"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="go" d="M4 2.5v11l9-5.5z"/><path class="stop" d="M4 3h3v10H4zM9 3h3v10H9z"/></svg></button>
+        <input id="scrub" type="range" min="0" max="30" step="0.05" value="0" aria-label="Time in the routine">
+        <button id="reset" type="button" hidden>Reset</button>
+      </div>
+      <p class="verdict"><output id="verdict">26.6 s of the 30 s allowed.</output> <span id="hint" hidden>Drag the ring to change where the robot shoots from.</span></p>
+      <p class="source">The paths and waits come from <a href="https://github.com/MOEbo-Sapiens/moebo-sapiens-decode/blob/cd3fc8d/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/opmodes/Auto.java">the code we ran at Worlds</a> (the speeds and the balls are simulated).</p>
+    </figcaption>
+  </figure>
+
+  <p class="about-robot">The robot here is running our FTC team's 21-ball autonomous from 2026. It had a coaxial swerve drivetrain, which was faster than anything we'd used before but a lot harder to program, so I wrote a path follower for it called <a href="https://github.com/GoKubar/MOEtion">MOEtion</a>. Its drive code became Pedro Pathing's swerve support, and I also wrote the <a href="https://pedropathing.com/docs/pathing/tuning/drivetrain/swerve/swerve-tuning">tuning guide</a>. The wheels here run on those same swerve kinematics: each wheel's velocity (the yellow arrow) is the robot's velocity plus the part that comes from turning.</p>
+</header>
+
+<main id="work">
+  <section id="flashtex">
+    <div class="head">
+      <h2>FlashTeX</h2>
+      <p class="links"><a href="https://flash-tex.github.io/flashtex">Website</a> <a href="https://github.com/flash-tex/flashtex">Source</a> (100+ stars)</p>
+    </div>
+    <div class="prose">
+      <p>FlashTeX is a LaTeX engine written in Rust, with a native Mac editor. It's basically a superset of pdfTeX: the PDFs come out byte for byte the same (we've checked this on a 592-page math textbook, among others), but it also compiles incrementally. LaTeX normally rebuilds the whole document every time, while FlashTeX keeps its state between compiles and only redoes the pages that an edit affects, so the preview updates as you type.</p>
+      <p>We started it at HackCMU 2026, where it won the optimization track, and we're still working on it.</p>
+    </div>
+
+    <figure id="race">
+      <h3>Time to update after one edit to a 1,002-page document</h3>
+      <div class="lane"><span>FlashTeX, until the edited page is ready</span><strong>19.6 ms</strong><i class="bar flash"></i></div>
+      <div class="lane"><span>pdfLaTeX, one full pass</span><strong>12.1 s</strong><i class="bar pdf"></i></div>
+      <figcaption>
+        <button id="run-race" type="button" hidden>Run both in real time</button>
+        <span id="clock" aria-hidden="true"></span>
+        <span id="clock-done" class="unseen" role="status"></span>
+        <span class="note">FlashTeX's bar is hard to see because both are drawn to the same scale. The times are medians on the same GitHub-hosted M1 machine, from <a href="https://github.com/flash-tex/flashtex#benchmarks">our benchmarks</a>.</span>
+      </figcaption>
+    </figure>
+
+    <picture>
+      <source media="(max-width: 640px)" srcset="img/flashtex-narrow-720.webp" width="720" height="746">
+      <img class="shot" src="img/flashtex-window-1800.webp" srcset="img/flashtex-window-1000.webp 1000w, img/flashtex-window-1800.webp 1800w" sizes="(max-width: 1280px) 92vw, 1190px" width="1800" height="1128" loading="lazy" alt="The full FlashTeX window on a Mac, with a math textbook open: project files, LaTeX source, the typeset page and a list of warnings.">
+    </picture>
+  </section>
+
+  <section id="ivy">
+    <div class="head">
+      <h2>Ivy</h2>
+      <p class="links"><a href="https://pedropathing.com/docs/ivy">Docs</a> <a href="https://github.com/Pedro-Pathing/Ivy">Source</a></p>
+    </div>
+    <div class="prose">
+      <p>Ivy is a command library for FTC robots. You write small commands (like following a path or running the intake) and combine them, and one scheduler runs them all on a single thread. We made it because otherwise you end up managing state machines by hand, which gets pretty hard to follow when the robot has to drive, collect and shoot at the same time.</p>
+      <p>I wrote it with Baron Henderson, Davis Luxenberg and other Pedro Pathing contributors, and it's now the official command library for Pedro Pathing.</p>
+    </div>
+
+    <figure class="cycle">
+      <h3>Example: picking up balls and shooting them</h3>
+      <div class="rows">
+        <code>sequential(</code><i></i>
+        <code>  deadline(</code><i></i>
+        <code>    follow(follower, toRow),</code><i class="bar" style="--from:0;--to:1.29"></i>
+        <code>    waitMs(700).then(intake.run())</code><i class="bar two" style="--from:0;--to:1.29"></i>
+        <code>  ),</code><i></i>
+        <code>  follow(follower, toGoal),</code><i class="bar" style="--from:1.29;--to:2.57"></i>
+        <code>  race(</code><i></i>
+        <code>    waitUntil(shooter::ready),</code><i class="bar" style="--from:2.57;--to:2.77"></i>
+        <code>    waitMs(500)</code><i class="bar cut" style="--from:2.57;--to:2.77"></i>
+        <code>  ),</code><i></i>
+        <code>  shooter.fire()</code><i class="bar" style="--from:2.77;--to:2.92"></i>
+        <code>)</code><i></i>
+      </div>
+      <figcaption>The bars show when each command runs (2.9 seconds in total, with simulated motors). <code>deadline</code> stops the intake once the robot is done driving, and <code>race</code> shoots as soon as the shooter is ready, or after 500 ms if it never is.</figcaption>
+    </figure>
+  </section>
+
+  <section id="more">
+    <h2>Other work</h2>
+    <dl>
+      <div>
+        <dt>CMU Moon Miners</dt><dd class="when">Since September 2026</dd>
+        <dd>We're building a rover for NASA's Lunabotics challenge, and I'm a core member of the navigation team (ROS 2 and Nav2). I added a costmap that remembers obstacles after the rover can't see them anymore and a recovery that backs it out when it gets stuck, and I made randomized maps to test the planner on. I've also done much of the data processing for training our own obstacle detection model, like aligning and labeling the LiDAR scans.</dd>
+      </div>
+      <div>
+        <dt>Speechify</dt><dd class="when">Since October 2026</dd>
+        <dd>I'm a software engineering intern. I built Speechify's Firefox extension and a Linux desktop dictation app in Rust. I also improved the internal QA tooling from catching 28% of bugs to 57%, and I co-led the rollout of SimCloud, a cloud iOS simulator platform.</dd>
+      </div>
+      <div>
+        <dt>Teaching assistant</dt><dd class="when">Spring 2027</dd>
+        <dd>Principles of Imperative Computation (15-122) at Carnegie Mellon.</dd>
+      </div>
+      <div>
+        <dt>Automatic eyedropper</dt><dd class="when">Summer 2025</dd>
+        <dd>We made a device for older patients who have trouble with eye drops. It finds the eye with a camera and moves the dropper over it. I led the technical side (including the eye tracking and the motors), and we won the Technology Integration Award at Penn's Management &amp; Technology Summer Institute. <a href="https://github.com/subrama8/MTSI-Team-5">Team code</a></dd>
+      </div>
+      <div>
+        <dt>Reprise Financial</dt><dd class="when">Summer 2025</dd>
+        <dd>I was a data analytics intern. I built one model that predicts which loans won't be repaid and another that forecasts loan balances.</dd>
+      </div>
+      <div>
+        <dt>FTC robotics</dt><dd class="when">2021 to 2026</dd>
+        <dd>I led the software for my teams. We won three Delaware championships and went to Worlds four times. In 2026 our team, MOE, reached the playoffs in our division at Worlds and won the <a href="https://ftc-events.firstinspires.org/2025/team/365">Innovate Award</a>.</dd>
+      </div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <p class="lead">Email me at <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#107;&#99;&#103;&#111;&#121;&#97;&#108;&#64;&#97;&#110;&#100;&#114;&#101;&#119;&#46;&#99;&#109;&#117;&#46;&#101;&#100;&#117;">&#107;&#99;&#103;&#111;&#121;&#97;&#108;&#64;&#97;&#110;&#100;&#114;&#101;&#119;&#46;&#99;&#109;&#117;&#46;&#101;&#100;&#117;</a>.</p>
+  <p><a href="https://github.com/GoKubar/gokubar.github.io">Source for this page</a></p>
+</footer>
+</body>
+</html>
