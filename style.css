@@ -18,7 +18,7 @@
 
 
 :root {
-  color-scheme: light dark;
+  color-scheme: dark; /* for everyone, whatever their system is set to. The light colors are for printing. */
   --page: light-dark(#ffffff, #202429);
   --ink: light-dark(#17191c, #eceef0);
   --quiet: light-dark(#565c63, #b0b7bf);
@@ -353,7 +353,7 @@ footer .lead + p a { display: inline-block; padding-block: 0.7rem; }
   .field, .shot, #demo, #again, .skip { display: none; }
 }
 
-/* Browsers from before 2024 don't know light-dark(), so they get the light theme. */
+/* Browsers from before 2024 don't know light-dark(), so the colors are written out for them. */
 @supports not (color: light-dark(#000, #fff)) {
   :root {
     color-scheme: light;
@@ -362,5 +362,14 @@ footer .lead + p a { display: inline-block; padding-block: 0.7rem; }
     --track: #f1f3f5; --mark: #cfdcfb; --alliance: #10378e; --on-alliance-button: #ffffff;
     --grid: #e1e4e8; --tape: #9aa1a9; --blue: #3570f0; --red: #c7202b;
     --purple: #8a3fc4; --green: #1f9d4d; --path: #1141b0; --arrow: #e87500;
+  }
+  @media screen {
+    :root {
+      color-scheme: dark;
+      --page: #202429; --ink: #eceef0; --quiet: #b0b7bf; --rule: #3e454c; --link: #b3caff; --underline: #7ea4ff;
+      --button: #2c5fdc; --button-hover: #2450c4; --bar: #4f80f5; --track: #2a2f35; --mark: #2b4280; --alliance: #0b2a78;
+      --on-alliance-button: #dce6ff; --grid: #343a41; --tape: #626a73; --blue: #4f80f5; --red: #d4454e; --purple: #a45be0;
+      --green: #37b765; --path: #7ea4ff; --arrow: #ff9d2e;
+    }
   }
 }
